@@ -3,9 +3,7 @@
 - #4 closed (Clap integration)
 - #12 closed (Modularity)
 
-## Decisions
-
-## Todos
+Since gitter was offline a regular meeting was not possible.
 
 ---
 # 19.01.2017
