@@ -1,3 +1,13 @@
+# 26.01.2017
+## Topics
+- #4 closed (Clap integration)
+- #12 closed (Modularity)
+
+## Decisions
+
+## Todos
+
+---
 # 19.01.2017
 ## Topics
 - Current code + review.
