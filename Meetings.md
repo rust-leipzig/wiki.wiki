@@ -1,3 +1,17 @@
+# 02.02.2017
+
+## Topics
+- #4 and #12 are closed, so we are pretty happy to continue our work here
+- #8 and #6 are a bit delayed, but we will continue the work
+- #11 closed, for further contribution we have #19 now (http server integration)
+
+## Todo until next meeting 
+- #18 and #9 (error handling and test coverage)
+- #19 as a first test implementation
+- #6 and #8 continued
+
+---
+
 # 26.01.2017
 ## Topics
 - #4 closed (Clap integration)
@@ -6,6 +20,7 @@
 Since gitter was offline a regular meeting was not possible.
 
 ---
+
 # 19.01.2017
 ## Topics
 - Current code + review.
