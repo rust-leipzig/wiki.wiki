@@ -1,9 +1,12 @@
 # 09.02.2017
 # Topics
 - #9 and #21 closed (we have now a sane error handling)
+- had a short look at rocket.rs framework. It is cool, but needs a nightly compiler
+- next week is a meetup @ the basislager :)
 
 # Todos
-
+- look forward to #8/#6
+- increase test coverage (#18)
 ---
 
 # 02.02.2017
