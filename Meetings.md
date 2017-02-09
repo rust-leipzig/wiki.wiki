@@ -1,3 +1,11 @@
+# 09.02.2017
+# Topics
+- #9 and #21 closed (we have now a sane error handling)
+
+# Todos
+
+---
+
 # 02.02.2017
 
 ## Topics
@@ -5,7 +13,7 @@
 - #8 and #6 are a bit delayed, but we will continue the work
 - #11 closed, for further contribution we have #19 now (http server integration)
 
-## Todo until next meeting 
+## Todos
 - #18 and #9 (error handling and test coverage)
 - #19 as a first test implementation
 - #6 and #8 continued
@@ -32,7 +40,7 @@ Since gitter was offline a regular meeting was not possible.
     - Preferred merge action: squash commits
 - Merging commits can be done by everyone but not the contributor, which means we have a code review by another participant
 
-## Todo until next meeting
+## Todos
 - Add sane error handling (get rid of `.unwrap(), .expect(...)`, add explaining error messages) #9
 - Replace the current CLI parsing with clap #4
 - Investigate possible web server integration #11
