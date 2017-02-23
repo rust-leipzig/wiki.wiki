@@ -1,3 +1,13 @@
+# 23.02.2017
+# Topics
+- #8 closed, #6 resolved
+- test coverage increased (#18 resolved)
+- markdown crate slow (#26)
+
+# Todos
+
+---
+
 # 09.02.2017
 # Topics
 - #9 and #21 closed (we have now a sane error handling)
@@ -7,6 +17,7 @@
 # Todos
 - look forward to #8/#6
 - increase test coverage (#18)
+
 ---
 
 # 02.02.2017
