@@ -7,7 +7,8 @@
 - markdown crate slow (#26)
 
 # Todos
-- iron integration needs review (#33)
+- iron integration needs review (#33) and spawns new upcoming issues
+- we wait a bit more for the markdown.rs pull request
 
 ---
 
