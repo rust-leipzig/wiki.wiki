@@ -1,3 +1,5 @@
+*Our weekly meeting is on every Thursdays at 9pm within our gitter chat.*
+
 # 23.02.2017
 # Topics
 - #8 closed, #6 resolved
