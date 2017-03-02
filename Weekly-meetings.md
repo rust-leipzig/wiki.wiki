@@ -6,7 +6,7 @@
 - #35 (iron code cleanup) waiting for review and merge
 
 # Todos
-- 
+- Look forward for open issues and pull requests
 
 ---
 
