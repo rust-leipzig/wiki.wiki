@@ -1,5 +1,15 @@
 *Our weekly meeting is on every Thursdays at 9pm within our gitter chat.*
 
+# 02.03.2017
+# Topics
+- still no response from the markdown crate owner
+- #35 (iron code cleanup) waiting for review and merge
+
+# Todos
+- 
+
+---
+
 # 23.02.2017
 # Topics
 - #8 closed, #6 resolved
