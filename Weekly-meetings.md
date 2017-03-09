@@ -1,5 +1,17 @@
 *Our weekly meeting is on every Thursdays at 9pm within our gitter chat.*
 
+# 09.03.2017
+# Topics
+- #36 merged: HTML file creation in output directory 
+- #35 merged: Cleanup iron and overall code 
+- related issues are closed too
+- still no response from the markdown crate owner
+
+# Todos
+- Try to finish more issues before the meetup
+
+---
+
 # 02.03.2017
 # Topics
 - still no response from the markdown crate owner
