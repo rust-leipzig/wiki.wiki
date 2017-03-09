@@ -12,7 +12,7 @@
 - Folder structure of markdown files is not preserved during html generation
 - Find a way to solve the markdown crate issue:
     1. Forking it and using our fork
-    2. Creating bindings to another lib
+    2. Creating bindings to another lib (maybe the most economic solution)
     3. Creating it fully by our own
 
 ---
