@@ -6,6 +6,7 @@
 - #35 merged: Cleanup iron and overall code 
 - related issues are closed too
 - still no response from the markdown crate owner
+- loading plugins could be problematic, we found out that loading .so files is not a good option
 
 # Todos
 - Try to finish more issues before the meetup
