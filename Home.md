@@ -7,6 +7,7 @@
 - related issues are closed too
 - still no response from the markdown crate owner
 - loading plugins could be problematic, we found out that loading .so files is not a good option
+    - A first solution would be to insert the plugins within our repo, so they will be compiled together with the lib.
 
 # Todos
 - Try to finish more issues before the meetup
