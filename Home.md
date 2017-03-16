@@ -1,5 +1,12 @@
 *Our weekly meeting is on every Thursdays at 9pm within our gitter chat.*
 
+# 16.03.2017 - Meetup
+# Topics
+- Markdown crate performance improvement merged, but we are looking forward to our own mapping of an existing library.
+- WebServer Integration should be able to edit files (like an internal editor)
+
+---
+
 # 09.03.2017
 # Topics
 - #36 merged: HTML file creation in output directory 
