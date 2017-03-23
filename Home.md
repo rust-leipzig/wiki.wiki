@@ -3,6 +3,7 @@
 # 23.03.2017
 # Topics
 - #46 closed, we are now using the error chain crate for error handling
+- The testcoverage is not triggered for the current master and hangs at your "commented the main function" commit.
 
 ---
 
