@@ -1,5 +1,11 @@
 *Our weekly meeting is on every Thursdays at 9pm within our gitter chat.*
 
+# 23.03.2017
+# Topics
+- #46 closed, we are now using the error chain crate for error handling
+
+---
+
 # 16.03.2017 - Meetup
 # Topics
 - Markdown crate performance improvement merged, but we are looking forward to our own mapping of an existing library.
