@@ -1,6 +1,7 @@
 *Our weekly meeting is on every Thursdays at 9pm within our gitter chat.*
 # 30.03.2017
 - kcov is broken in relation to cargo, coverage upload currently not possible
+- created two issues #49, #50
 
 ---
 
