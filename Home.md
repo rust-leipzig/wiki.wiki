@@ -1,5 +1,11 @@
 *Our weekly meeting is on every Thursdays at 9pm within our gitter chat.*
 
+# 04.05.2017
+- Increased test coverage! :)
+- HTTP Error handling open (#53)
+
+---
+
 # 13.04.2017
 - Nothing to mention
 
