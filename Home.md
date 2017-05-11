@@ -1,5 +1,12 @@
 *Our weekly meeting is on every Thursdays at 9pm within our gitter chat.*
 
+# 11.05.2017
+- we have a new merge request open (#54)
+    - needs review
+- requested changes for #53
+
+---
+
 # 04.05.2017
 - Increased test coverage! :)
 - HTTP Error handling open (#53)
